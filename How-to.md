@@ -14,6 +14,7 @@ Following options (placeholder) are available for you to use in the template fil
 - $Language$
 
   Will be replaced with the language associated with the file ending. 
+
   Example: Language C with .c and .h files in the whitelist. .c and .h file will have C as Language.
 
 - $Path$
