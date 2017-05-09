@@ -9,7 +9,7 @@ Save the current whitelist when closing the application. Removed endings or lang
 Messages will be seen on the bottom of the application if the setting is active.
 
 - Start on context click [Standard: ON]
-###Only available if you registered the .exe in the file or folder context under the Advanced tab.
+### Only available if you registered the .exe in the file or folder context under the Advanced tab.
 If the setting is active the application is starting when clicking on the context menu item Open with LatexInclude from the windows context menu. If the setting is not active, an outputfile will be generated without starting LatexInclude.
 
 - Use relative path [Standard: Off]
@@ -20,7 +20,7 @@ If set to active, two windows will pop up, one for the working directory and one
 If this setting is active, folder selection windows will have the path you set as startup path.
 ___
 ## Advanced
-##Must start the application as admin to use these.
+## Must start the application as admin to use these.
 - File context
 Register/unregisters file context menu item in the windows explorer context
 
