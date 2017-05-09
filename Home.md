@@ -8,15 +8,6 @@ You can customize the output .tex according to your needs.
 * Add Sections and subsections
 * Change the order of your listed files
 
-#### Example
-Say you want to include different files in different folders in a .tex file.
-<p align="left">
-  <img src="images/example_folderstructure.png" width="200"/>
-</p>
-
-VS-LaTeX-Include does the job for you so you don't have to worry about those pesky path declerations.
-
-
 ### Installation
 [VS-LaTeX-Include release](https://github.com/AndiRoither/VS-LaTexInclude/releases)  
 
