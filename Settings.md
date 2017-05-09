@@ -37,8 +37,7 @@ ___
   If this setting is active, folder selection windows will have the path you set as startup path.
 ___
 ## <a name="advanced"></a>Advanced
-## Must start the application as admin to use these.
-## File context
+#### Must start the application as admin to use these.
 - <a name="filecontext"></a>File context
 
   Register/unregisters file context menu item in the windows explorer context
