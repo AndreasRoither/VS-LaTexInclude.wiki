@@ -1,4 +1,3 @@
-# How to
 
 - [Install](#install)
 - [Add languages or endings](#lore)
