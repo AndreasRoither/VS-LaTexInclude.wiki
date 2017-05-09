@@ -1,1 +1,19 @@
 # How to
+
+- [Install](#install)
+- [Your own templates](#yourowntemplates)
+
+## <a name="install"></a> Installing LatexInclude
+Download the latest release from here: [VS-LaTeX-Include release](https://github.com/AndiRoither/VS-LaTexInclude/releases)  
+Place the .exe anywhere and run it. The application will create the necessary files in the folder. Make sure the application has the rights to do so.
+
+## <a name="yourowntemplates"></a> Using your own latex templates
+You can always use your own Latex code/text. Locate the folder you placed the .exe in and open up the Resources folder. If you can' find this folder it hasn't been created by the application yet. In this case start the application and close it after it started properly.
+
+Following options (placeholder) are available for you to use in the template files:
+- $Language$
+  Will be replaced with the language associated with the file ending. Example: Language C with .c and .h files in the 
+  whitelist will have C as Language.
+
+- $Path$
+  Will be replace with the path to your file. Can be the relative path or the absolute path, depending on your settings.
