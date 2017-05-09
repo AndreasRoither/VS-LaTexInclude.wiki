@@ -13,22 +13,3 @@ You can customize the output .tex according to your needs.
 
 ### How to use
 Place the executable wherever you desire and run it.
-
-### Technology used
-Built with [Visual Studio](https://www.visualstudio.com/downloads/)
-
-#### Framework:
-* MVVM Light Toolkit
-
-#### Nuggets:
-* Install-Package WindowsAPICodePack-Core
-* Install-Package WindowsAPICodePack-ExtendedLinguisticServices
-* Install-Package WindowsAPICodePack-Sensors
-* Install-Package WindowsAPICodePack-Shell
-* Install-Package WindowsAPICodePack-ShellExtensions
-* Install-Package Extended.Wpf.Toolkit
-* Install-Package Costura.Fody
-* Install-CleanReferencesTarget
-
-#### UI Framework MahApps Metro:
-* Install-Package MahApps.Metro
