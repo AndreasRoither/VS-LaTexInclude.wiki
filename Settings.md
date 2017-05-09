@@ -2,6 +2,7 @@
 Explanations for the settings
 
 [General](#general)
+
 [Advanced](#advanced)
 
 - [Save Whitelsit](#savewhitelist)
