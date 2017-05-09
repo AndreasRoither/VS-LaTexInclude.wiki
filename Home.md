@@ -7,6 +7,3 @@ You can customize the output .tex according to your needs.
 * Change Title, Date and other basic inormation
 * Add Sections and subsections
 * Change the order of your listed files
-
-### Installation
-[VS-LaTeX-Include release](https://github.com/AndiRoither/VS-LaTexInclude/releases)  
