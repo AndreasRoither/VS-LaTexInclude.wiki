@@ -10,6 +10,3 @@ You can customize the output .tex according to your needs.
 
 ### Installation
 [VS-LaTeX-Include release](https://github.com/AndiRoither/VS-LaTexInclude/releases)  
-
-### How to use
-Place the executable wherever you desire and run it.
