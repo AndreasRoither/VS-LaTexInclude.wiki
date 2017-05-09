@@ -13,8 +13,8 @@ You can always use your own Latex code/text. Locate the folder you placed the .e
 Following options (placeholder) are available for you to use in the template files:
 - $Language$
 
-  Will be replaced with the language associated with the file ending. Example: Language C with .c and .h files in the 
-  whitelist will have C as Language.
+  Will be replaced with the language associated with the file ending. 
+  Example: Language C with .c and .h files in the whitelist. .c and .h file will have C as Language.
 
 - $Path$
 
