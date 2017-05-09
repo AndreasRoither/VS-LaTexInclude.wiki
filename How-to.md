@@ -20,4 +20,4 @@ Following options (placeholder) are available for you to use in the template fil
 
 - $Path$
 
-  Will be replace with the path to your file. Can be the relative path or the absolute path, depending on your settings.
+  Will be replaced with the path to your file. Could either be the relative path or the absolute path, depending on your settings.
