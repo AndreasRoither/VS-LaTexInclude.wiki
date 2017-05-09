@@ -3,13 +3,14 @@ Explanations for the settings
 
 [General](#general)
 
-[Advanced](#advanced)
-
 - [Save Whitelsit](#savewhitelist)
 - [Status bar](#statusbar)
 - [Start on context click](#contextclick)
 - [Use relative path](#relativepath)
 - [Custom path](#custompath)
+
+[Advanced](#advanced)
+
 - [File context](#filecontext)
 - [Folder context](#foldercontext)
 
