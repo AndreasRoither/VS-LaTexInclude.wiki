@@ -39,6 +39,7 @@ ___
 - <a name="copyclipboard"></a>Copy tex to clipboard [Standard: Off]
   
   If this setting is active, clicking on the tex button in the homeview will copy the finished tex code to your clipboard.
+  The view will not switch to the texteditor, instead you get a notification on the bottom.
 
 - <a name="custompath"></a>Use custom start path [Standard: Off]
 
