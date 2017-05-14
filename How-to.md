@@ -9,7 +9,15 @@ Download the latest release from here: [VS-LaTeX-Include release](https://github
 Place the .exe anywhere and run it. The application will create the necessary files. Make sure the application has the rights to do so (start as admin or change folder rights).
 
 ## <a name="update"></a> Updating LatexInclude
-LaTexInclude automatically checks on startup if a new version is available.
+LaTexInclude automatically checks on startup if a new version is available. If a new version is available a window will open up, displaying information of the new update. You have three options:
+- Download
+  You can choose where you want to download the new .exe but standardpath is the executing folder (where you started the 
+exe). After selecting the path, the new version will get downloaded. If a file "LaTexInclude.exe" is already existing, a file with a similiar name will be created. When the download is finished a commando prompt will open and delete the old .exe and rename the new .exe to "LaTexInlcude.exe". This wil ensure that if you already had settings or a registry entry that you still have the same settings.
+- Github
+  This will open up the Github page with the latest releases.
+
+- Later
+  This will allow you to continue without updating.
 
 
 ## <a name="lore"></a> Adding languages or endings
