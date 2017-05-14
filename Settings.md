@@ -7,6 +7,7 @@ Explanations for the settings
 - [Status bar](#statusbar)
 - [Start on context click](#contextclick)
 - [Use relative path](#relativepath)
+- [Copy tex to clipboard](#copyclipboard)
 - [Custom path](#custompath)
 
 [Advanced](#advanced)
@@ -34,6 +35,10 @@ ___
 
   This allows you to generate a relative path from your working directory to the file directory.
   If set to active, two windows will pop up, one for the working directory and one for the file directory.
+
+- <a name="copyclipboard"></a>Copy tex to clipboard [Standard: Off]
+  
+  If this setting is active, clicking on the tex button in the homeview will copy the finished tex code to your clipboard.
 
 - <a name="custompath"></a>Use custom start path [Standard: Off]
 
