@@ -1,11 +1,16 @@
 
 - [Install](#install)
+- [Update](#update)
 - [Add languages or endings](#lore)
 - [Your own templates](#yourowntemplates)
 
 ## <a name="install"></a> Installing LatexInclude
 Download the latest release from here: [VS-LaTeX-Include release](https://github.com/AndiRoither/VS-LaTexInclude/releases)  
 Place the .exe anywhere and run it. The application will create the necessary files. Make sure the application has the rights to do so (start as admin or change folder rights).
+
+## <a name="update"></a> Updating LatexInclude
+LaTexInclude automatically checks on startup if a new version is available.
+
 
 ## <a name="lore"></a> Adding languages or endings
 Locate to the folder you placed the .exe in. Open the Ressource folder in which you will find a file called "WhiteList.txt". Open the file with a text editor and edit it to your liking. Languages are marked with # and every ending below the # will be categorized as that language till the next #.
