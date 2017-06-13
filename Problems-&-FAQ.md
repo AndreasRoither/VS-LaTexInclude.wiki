@@ -2,7 +2,7 @@
 
   A Ressource folder will be generated after the first launch of the application. Make sure the application has the needed rights.
 
-- Can't add a registry entry for context menu.
+- Can't add a registry entry for the context menu.
 
   Restart application with admin rights.
 
