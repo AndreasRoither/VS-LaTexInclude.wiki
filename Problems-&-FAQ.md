@@ -5,3 +5,11 @@
 - Can't add a registry entry for context menu.
 
   Restart application with admin rights.
+
+- Some files won't show up in my file list.
+
+  Some files can only be accessed if the program has admin rights. Restart the application with admin rights.
+
+- I can't restart the program with admin rights!
+
+  Right click on the .exe and click Run as Administrator.
