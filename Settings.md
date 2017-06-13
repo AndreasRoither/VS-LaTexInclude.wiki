@@ -43,7 +43,7 @@ ___
 
 - <a name="custompath"></a>Use custom start path [Standard: Off]
 
-  If this setting is active, folder selection windows will have the path you set as startup path.
+  If this setting is active, folder selection windows will have the path you set as startup path. To select a custom startup path for the folder selection click on the button "Path". If you want to delete the path click the "Clear" button.
 ___
 ## <a name="advanced"></a>Advanced
 #### Must start the application as admin to use these.
