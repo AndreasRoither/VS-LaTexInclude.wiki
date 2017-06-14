@@ -49,9 +49,9 @@ ___
 #### Must start the application as admin to use these.
 - <a name="filecontext"></a>File context
 
-  Register/unregisters file context menu item in the windows explorer context
+  Register/unregisters file context menu item in the windows explorer context using the registry
 
 - <a name="foldercontext"></a>Folder context
 
-  Register/unregisters folder context menu item in the windows explorer context
+  Register/unregisters folder context menu item in the windows explorer context using the registry
 
