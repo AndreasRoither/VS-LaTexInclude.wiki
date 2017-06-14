@@ -13,3 +13,5 @@
 - I can't restart the program with admin rights!
 
   Right click on the .exe and click Run as Administrator.
+
+LaTexInclude creates a Crashlog. You can post the content of it to the issues. The log is located in the same folder the exe started from.
