@@ -2,7 +2,7 @@
 - [Install](#install)
 - [Update](#update)
 - [Add languages or endings](#lore)
-- [Your own templates](#yourowntemplates)
+- [Your own templates & premable](#yourowntemplates)
 
 ## <a name="install"></a> Installing LatexInclude
 Download the latest release from here: [VS-LaTeX-Include release](https://github.com/AndiRoither/VS-LaTexInclude/releases)  
