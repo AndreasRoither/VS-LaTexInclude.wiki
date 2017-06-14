@@ -12,6 +12,6 @@
 
 - I can't restart the program with admin rights!
 
-  Right click on the .exe and click Run as Administrator.
+  Right click on the .exe and click Run as Administrator. Depending on your system, you might have to allow windows to start it when blocked by the windows smart scan. 
 
 LaTexInclude creates a Crashlog. You can post the content of it to the issues section. The log is located in the same folder where the .exe is saved.
