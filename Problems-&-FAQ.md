@@ -10,7 +10,7 @@
 
   Some files can only be accessed if the program has admin rights. Restart the application with admin rights.
 
-- I can't restart the program with admin rights!
+- I can't restart the program (with admin rights)!
 
   Right click on the .exe and click Run as Administrator. Depending on your system, windows defender smart scan may block the program. To start the programm click "more information" and click on the button "Run it anyway" (may be different depending on your language settings).
 
