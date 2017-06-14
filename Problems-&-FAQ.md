@@ -14,4 +14,4 @@
 
   Right click on the .exe and click Run as Administrator.
 
-LaTexInclude creates a Crashlog. You can post the content of it to the issues. The log is located in the same folder where the .exe is saved.
+LaTexInclude creates a Crashlog. You can post the content of it to the issues section. The log is located in the same folder where the .exe is saved.
