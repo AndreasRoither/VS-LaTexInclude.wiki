@@ -27,9 +27,11 @@ exe). After selecting the path, the new version will get downloaded. If a file "
 Locate to the folder you placed the .exe in. Open the Ressource folder in which you will find a file called "WhiteList.txt". Open the file with a text editor and edit it to your liking. Languages are marked with # and every ending below the # will be categorized as that language till the next #.
 
 ## <a name="yourowntemplates"></a> Using your own latex templates
-You can always use your own Latex code/text. Locate the folder you placed the .exe in and open up the Resources folder. If you can' find this folder it hasn't been created by the application yet. In this case start the application and close it after it started properly.
+You can always use your own Latex code/text. Locate the folder you placed the .exe in and open up the Resources folder. If you can' find this folder it hasn't been created by the application yet. In this case start the application and close it after it started properly. Additionally there is an option to use a premable.tex file. You can add all the stuff you want in it, basically its text or a header before your tex code.
 
-Following options (placeholder) are available for you to use in the template files:
+To use a premable locate the Ressource folder and create a new file "premable.tex" without the ". That's it, now add your own stuff to it.
+
+Following options (placeholder) are available for you to use in the template files, some can't be used in all of the templates:
 - $Language$
 
   Will be replaced by the language associated with the file ending. 
